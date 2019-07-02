@@ -8,7 +8,7 @@ https://developer.android.com/studio/index.html?hl=zh-cn
 
 Version 3.4.1 for Mac (1026 MB) 截止 2019-07-02
 
-配置完成后，我们打开 AVD Manager，点击 **“Create Virtual Device” ** 按钮创建一台 **Nexus 6P 模拟器**，至此 Android Studio 的安装配置工作就完成了。
+配置完成后，我们打开 AVD Manager，点击 **Create Virtual Device** 按钮创建一台 **Nexus 6P 模拟器**，至此 Android Studio 的安装配置工作就完成了。
 
 `Tip`: 如果没接触过 andorid，建议百度一下如何创建模拟器。
 
@@ -23,7 +23,7 @@ Version 1.35.1 (1.35.1) 截止 2019-07-02
 
 Flutter 源站在国内可能不太稳定，因此谷歌中国开发者社区（GDG）专门搭建了临时镜像，使得我们的 Flutter 命令行工具可以到该镜像站点下载所需资源。
 
-1.配置镜像站点的环境变量。
+1. 配置镜像站点的环境变量。
 
 对于 macOS 和 Linux 系统来说，通过文本编辑器，打开 **~/.bash_profile** 文件，在文件最后添加以下代码，来配置镜像站点的环境变量：
 
@@ -35,7 +35,7 @@ https://pub.flutter-io.cn；随后新建 FLUTTER_STORAGE_BASE_URL，其值为 ht
 
 `Tip`: 关注 Flutter 社区 [Using Flutter in China](https://flutter.dev/community/china)，获取最新可用镜像资源。
 
-2.下载安装最新稳定版 Flutter SDK
+2. 下载安装最新稳定版 Flutter SDK
 
 [Flutter SDK Stable channel 官网下载地址](https://flutter.dev/docs/development/tools/sdk/releases?tab=macos)
 
