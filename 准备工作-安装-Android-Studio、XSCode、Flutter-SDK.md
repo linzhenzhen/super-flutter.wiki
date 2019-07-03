@@ -55,3 +55,6 @@ Version 1.5+ 截止 2019-07-02
 
 `source ~/.bash_profile`
 
+参考：[入门: 在macOS上搭建Flutter开发环境](cloud.bytedance.net/rocket/demand?project=483&biz=10000011&demandVersion=&demandVersionType=)
+
+`Tip`: 重启 Terminal
