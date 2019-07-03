@@ -53,5 +53,5 @@ Version 1.5+ 截止 2019-07-02
 
 > 3.让环境变量生效需执行以下命令，否则会报错 command not found: flutter
 
-source ~/.bash_profile
+`source ~/.bash_profile`
 
