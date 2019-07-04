@@ -1,6 +1,6 @@
 > 使用命令行调试 Flutter 不方便，所以这里选择配置更高的 Android & iOS 开发环境。
 
-Flutter 提供一个命令，来检测或者提示需要集成安装的开发环境，并给出相应的安装方法
+Flutter 提供一个命令，来协助检测和提示需要集成安装的工程依赖，并给出相应的安装方法
 
 `flutter doctor`
 
@@ -61,3 +61,9 @@ Flutter 提供一个命令，来检测或者提示需要集成安装的开发环
 * ideviceinstaller 则是一个使用它们在 iOS 设备上管理 App 的工具。
 
 安装了它们，Flutter 就可以进行 iOS 真机的开发调试～
+
+> 开发工具的插件，Flutter 集成了 Dart
+
+VSCode 搜索 Flutter 插件安装即可。
+
+Android Studio 在 Preferences > Plugins 搜索 Flutter 安装重启应用即可。
